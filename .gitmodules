@@ -22,3 +22,6 @@
 [submodule "external/soloud"]
 	path = external/soloud
 	url = https://github.com/jarikomppa/soloud.git
+[submodule "external/multiplayer-lib"]
+	path = external/multiplayer-lib
+	url = https://github.com/KBOX1234/multiplayer-lib.git
